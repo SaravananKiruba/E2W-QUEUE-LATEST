@@ -65,7 +65,7 @@ function App() {
       <AuthProvider>
         <QueueProvider>
           <LanguageProvider>
-            <BrowserRouter>
+            <BrowserRouter basename="/E2W-QUEUE-LATEST">
               <Routes>
                 {/* Public Routes */}
                 <Route path="/" element={<QRJoinPage />} />
